@@ -57,3 +57,10 @@ with aba_painel:
 </ul>
 </div>
 """, unsafe_allow_html=True)
+
+with aba_conteudo1:
+
+st.markdown("---")
+st.markdown("""
+<div style="font-family: sans-serif; line-height: 1.6;">
+<h3>Tipos de desastres🌪️🌩️<h3>
