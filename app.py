@@ -9,7 +9,7 @@ st.set_page_config(page_title="Monitor Meteorológico", page_icon="🌦️")
 
 # 1. Conectar ao Firebase usando os "Secrets" do Streamlit
 if not firebase_admin._apps:
-    cred_dict = dict(st.secrets["firebase"])
+    cred_dict = json.loads(st.secrets["firebase_json"]
     cred = credentials.Certificate(cred_dict)
     firebase_admin.initialize_app(cred)
 
@@ -19,7 +19,7 @@ st.title("🌦️ Painel de Meteorologia")
 
 # 2. Buscar dados na API gratuita Open-Meteo (Exemplo: Araçariguama/SP)
 lat, lon = -23.4386, -47.0614
-url = f"https://open-meteo.com{lat}&longitude={lon}&current=temperature_2m,relative_humidity_2m,wind_speed_10m"
+url = f"https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}&current=temperature_2m,relative_humidity_2m,wind_speed_10m"
 
 resposta = requests.get(url).json()
 clima_atual = resposta["current"]
