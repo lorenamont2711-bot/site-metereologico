@@ -27,8 +27,8 @@ with aba_inicio:
 
 with aba_painel:
 
-st.markdown("---")
-st.markdown("""
+ st.markdown("---")
+ st.markdown("""
 <div style="font-family: sans-serif; line-height: 1.6;">
 <h2>🌿 Guia Ecológico: Classificação de Desastres Meteorológicos e Prevenção</h2>
 <p>O monitoramento contínuo de <strong>temperatura, umidade e velocidade do vento</strong> ajuda a identificar sinais antecipados de eventos climáticos extremos e reduzir impactos ambientais e humanos.</p>
