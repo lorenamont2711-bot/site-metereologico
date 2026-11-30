@@ -23,6 +23,9 @@ with aba_inicio:
 <h1> 🌦️Meteorológia o que precisa saber
 <p>Esse site contém curiosidades de desastres meteológicos, formas de prevenção e como são formados<p>
 
+""", unsafe_allow_html=True)
+
+with aba_painel:
 
 st.markdown("---")
 
