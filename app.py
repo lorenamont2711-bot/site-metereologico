@@ -71,6 +71,7 @@ st.markdown("""
 <ul>
  <p style="font-size: 20px; margin-top: 25px;">☁️ Uma nuvem chamada Super célula segura a corrente fria em cima e a quente embaixo;</p>
  <p style="font-size: 20px; margin-top: 25px;">🔥❄️ O ar frio é pesado ou seja, desce, enquanto o ar quente é leve e quer subir;</p>
- <p style="font-size: 20px; margin-top: 25px;">💨 A tampa(Nuvem Super Célula) rompe, e essas duas massar de ar se encontram, o ar frio decendo com força bruta, e o ar quente subindo com a mesma intensidade</p>
+ <p style="font-size: 20px; margin-top: 25px;">💨 A tampa(Nuvem Super Célula) rompe, e essas duas massar de ar se encontram, o ar frio decendo com força bruta, e o ar quente subindo com a mesma intensidade;</p>
+ <p style="font-size: 20px; margin-top: 25px;">🌪️ O tornado é formado assim que as duas correntes se encontram, além de que os ventos de ambas sobravam em direções diferentes o qu auxilia o come a girar.</p>
 """, unsafe_allow_html=True)
 
