@@ -67,6 +67,7 @@ st.markdown("""
 
 <h4>1. Tornados🌪️<h4>
 <ul>
-<li><strong>Como São Formados:</strong>São formados apartir de um encontro de uma corrente de frente fria com uma frente quente, onde:.</li>
+<li><strong>Como São Formados:</strong>São formados apartir de um encontro de uma corrente de frente fria com uma frente quente, onde:</li>
+<p style="font-size: 13px;">Uma nuvem chamada Super célula segura a corrente fria em cima e a quente embaixo</p>
 """, unsafe_allow_html=True)
 
