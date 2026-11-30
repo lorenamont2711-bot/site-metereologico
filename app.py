@@ -15,7 +15,7 @@ if not firebase_admin._apps:
 
 db = firestore.client()
 
-aba_inicio, aba_painel = st.tabs(["🏠Página Inicial", "🍀Guia Ecológico","🌪️Tipos de desastres"])
+aba_inicio, aba_painel, aba_conteudo1 = st.tabs(["🏠Página Inicial", "🍀Guia Ecológico","🌪️Tipos de desastres"])
 
 with aba_inicio:
     st.markdown("""
