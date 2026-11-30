@@ -63,6 +63,10 @@ with aba_conteudo1:
  st.markdown("---")
 st.markdown("""
 <div style="font-family: sans-serif; line-height: 1.6;">
-<h4>Tipos de desastres🌪️🌩️<h4>
+<h4>🌩️Tipos de desastres e como são formados🌪️<h4>
+
+<h4>1. Tornados🌪️<h4>
+<ul>
+<li><strong>Como São Formados:</strong>São formados apartir de um encontro de uma frente fria com uma frente quente.</li>
 """, unsafe_allow_html=True)
 
