@@ -17,7 +17,7 @@ db = firestore.client()
 
 aba_inicio, aba_painel = st.tabs(["🏠Página Inicial", "Monitoramento e Histórico"])
 
-  with aba_inicio:
+ with aba_inicio:
     st.markdown("""
 <div style="font-family: sans-serif; line-height: 1.6;">
 <h1> 🌦️Meteorológia o que precisa saber
@@ -25,7 +25,7 @@ aba_inicio, aba_painel = st.tabs(["🏠Página Inicial", "Monitoramento e Histó
 
 """, unsafe_allow_html=True)
 
-  with aba_painel:
+ with aba_painel:
 
 st.markdown("---")
 st.markdown("""
