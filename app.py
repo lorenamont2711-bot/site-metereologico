@@ -25,7 +25,7 @@ with aba_inicio:
 
 """, unsafe_allow_html=True)
 
- with aba_painel:
+with aba_painel:
 
 st.markdown("---")
 st.markdown("""
