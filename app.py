@@ -28,7 +28,6 @@ with aba_inicio:
 with aba_painel:
 
 st.markdown("---")
-
 st.markdown("""
 <div style="font-family: sans-serif; line-height: 1.6;">
 <h2>🌿 Guia Ecológico: Classificação de Desastres Meteorológicos e Prevenção</h2>
