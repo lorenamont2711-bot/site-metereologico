@@ -21,6 +21,7 @@ with aba_inicio:
     st.markdown("""
 <div style="font-family: sans-serif; line-height: 1.6;">
 <h1> 🌦️Meteorológia o que precisa saber
+st.markdown("---")
 <p>Esse site contém curiosidades de desastres meteológicos, formas de prevenção e como são formados<p>
 
 """, unsafe_allow_html=True)
