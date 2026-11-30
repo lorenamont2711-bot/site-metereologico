@@ -50,15 +50,16 @@ if dados:
 else:
     st.info("Nenhum registro salvo ainda.")
 
-st.markdown("---")
 
-st.markdown("""
+
+st.markdown("---")
+st.markdown('''
 <div style="font-family: sans-serif; line-height: 1.6;">
     <h2>🌿 Guia Ecológico: Classificação de Desastres Meteorológicos e Prevenção</h2>
     <p>O monitoramento contínuo de <strong>temperatura, umidade e velocidade do vento</strong> ajuda a identificar sinais antecipados de eventos climáticos extremos e reduzir impactos ambientais e humanos.</p>
 
     <h3>1. Ondas de Calor e Seca Extrema (Temperatura Alta + Baixa Umidade)</h3>
-    <ul>
+    </ul>
         <li><strong>Sinais de alerta:</strong> Temperaturas acima de 32 °C combinadas com umidade relativa do ar abaixo de 30%.</li>
         <li><strong>Riscos ecológicos:</strong> Queimadas em matas e áreas rurais, estresse hídrico na vegetação, perda de biodiversidade e queda na qualidade do ar.</li>
         <li><strong>Formas de prevenção:</strong> Evitar queimadas de lixo ou folhagens, preservar matas ciliares, economizar água e manter pontos de hidratação para fauna e população.</li>
