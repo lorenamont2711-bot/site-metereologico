@@ -23,7 +23,8 @@ with aba_inicio:
 <h1>🌦️Meteorológia o que precisa saber<h1>
 
 <p>Esse site contém curiosidades de desastres meteológicos, formas de prevenção e como são formados<p>
-<p>A mateologia é o estudo da atmosfera, seus eventos, e muitas coisas na natureza estão ligadas<p>
+</ul>
+<p>A mateológia é o estudo da atmosfera, seus eventos, e muitas coisas na natureza estão ligadas<p>
 """, unsafe_allow_html=True)
 
 with aba_painel:
