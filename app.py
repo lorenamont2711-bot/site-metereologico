@@ -9,7 +9,7 @@ st.set_page_config(page_title="Monitor Meteorológico", page_icon="🌦️")
 
 # 1. Conectar ao Firebase usando os "Secrets" do Streamlit
 if not firebase_admin._apps:
-    cred_dict = json.loads(st.secrets["firebase_key"])
+    cred_dict = json.loads(st.secrets["firebase"])
     cred = credentials.Certificate(cred_dict)
     firebase_admin.initialize_app(cred)
 
