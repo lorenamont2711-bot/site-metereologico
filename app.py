@@ -63,4 +63,6 @@ with aba_conteudo1:
 st.markdown("---")
 st.markdown("""
 <div style="font-family: sans-serif; line-height: 1.6;">
-<h4>Tipos de desastres🌪️🌩️ <h4>
+<h4>Tipos de desastres🌪️🌩️<h4>
+""", unsafe_allow_html=True)
+
