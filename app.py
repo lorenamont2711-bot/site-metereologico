@@ -49,3 +49,33 @@ if dados:
     st.dataframe(dados)
 else:
     st.info("Nenhum registro salvo ainda.")
+
+st.markdown("---")
+
+st.markdown("""
+<div style="font-family: sans-serif; line-height: 1.6;">
+    <h2>🌿 Guia Ecológico: Classificação de Desastres Meteorológicos e Prevenção</h2>
+    <p>O monitoramento contínuo de <strong>temperatura, umidade e velocidade do vento</strong> ajuda a identificar sinais antecipados de eventos climáticos extremos e reduzir impactos ambientais e humanos.</p>
+
+    <h3>1. Ondas de Calor e Seca Extrema (Temperatura Alta + Baixa Umidade)</h3>
+    <ul>
+        <li><strong>Sinais de alerta:</strong> Temperaturas acima de 32 °C combinadas com umidade relativa do ar abaixo de 30%.</li>
+        <li><strong>Riscos ecológicos:</strong> Queimadas em matas e áreas rurais, estresse hídrico na vegetação, perda de biodiversidade e queda na qualidade do ar.</li>
+        <li><strong>Formas de prevenção:</strong> Evitar queimadas de lixo ou folhagens, preservar matas ciliares, economizar água e manter pontos de hidratação para fauna e população.</li>
+    </ul>
+
+    <h3>2. Tempestades Severas e Vendavais (Queda de Pressão + Ventos Fortes)</h3>
+    <ul>
+        <li><strong>Sinais de alerta:</strong> Rajadas de vento acima de 50 km/h, aumento rápido da umidade e formação de nuvens carregadas.</li>
+        <li><strong>Riscos ecológicos:</strong> Queda de árvores, erosão do solo, danos à rede elétrica e assoreamento de rios.</li>
+        <li><strong>Formas de prevenção:</strong> Realizar poda preventiva de árvores em risco, manter calhas e bueiros desobstruídos e buscar abrigo longe de áreas arborizadas durante rajadas.</li>
+    </ul>
+
+    <h3>3. Enchentes e Deslizamentos (Chuvas Intensas + Solo Saturado)</h3>
+    <ul>
+        <li><strong>Sinais de alerta:</strong> Umidade elevada persistente (acima de 85%) associada a chuvas contínuas e volumosas.</li>
+        <li><strong>Riscos ecológicos:</strong> Contaminação de cursos d'água, perda de solo fértil e destruição de habitats ribeirinhos.</li>
+        <li><strong>Formas de prevenção:</strong> Não descartar lixo em ruas ou córregos, preservar a cobertura vegetal em encostas e acompanhar alertas da Defesa Civil (SMS 40199).</li>
+    </ul>
+</div>
+""", unsafe_allow_html=True)
